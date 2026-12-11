@@ -1,0 +1,9 @@
+bin/
+obj/
+buildfiles/
+grid_cache/
+uploads/
+appsettings.Development.json
+.DS_Store
+wwwroot/xspread/local-gridjs/
+*.lic

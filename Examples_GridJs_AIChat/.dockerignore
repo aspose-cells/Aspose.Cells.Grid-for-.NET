@@ -1,0 +1,8 @@
+bin/
+obj/
+buildfiles/
+grid_cache/
+uploads/
+appsettings.Development.json
+.DS_Store
+.git/
