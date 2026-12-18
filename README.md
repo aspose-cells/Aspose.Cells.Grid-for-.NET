@@ -26,10 +26,11 @@ Gird controls allow to import/export Excel files, manipulate data & formatting, 
 
 Directory | Description
 --------- | -----------
-[Example of Simple GridJs](Examples_GridJs.Simple)  |example that help you learn and use Aspose.Cells.GridJs to build .NET Core web application of Excel editor based on canvas rendering with simple and tiny code. 
+[Example of Simple GridJs](Examples_GridJs_Simple)  |example that help you learn and use Aspose.Cells.GridJs to build .NET Core web application of Excel editor based on canvas rendering with simple and tiny code. 
 [Examples of GridJs](Examples_GridJs)  |example that help you learn and use Aspose.Cells.GridJs to build .NET Core web application of Excel editor based on canvas rendering with more features. 
 [Example of AI Chat GridJs](Examples_GridJs_AIChat) | ASP.NET Core example for connecting Excel AI to a model, asking questions about a workbook, and writing reply tables.
-[Example of Redaction GridJs](Examples_GridJs.Redaction)  |example that help you learn and use Aspose.Cells.GridJs with redaction feature. 
+[Example of Redaction GridJs](Examples_GridJs_Redaction)  |example that help you learn and use Aspose.Cells.GridJs with redaction feature. 
+[Example of SSRM GridJs](Examples_GridJs_SSRM)  |example that help you learn and use Aspose.Cells.GridJs with the server side row model to open a large worksheet as row blocks instead of one whole sheet payload. 
 [Examples of GridDesktop](Examples_GridDesktop)  |example that help you learn and use Aspose.Cells.GridDesktop to build .NET desktop application of Excel editor.
 [Examples of GridWeb](Examples_GridWeb)  |example that help you learn and use Aspose.Cells.GridWeb to build Asp .NET/.NET Core web application of Excel editor based on html dom. 
  
