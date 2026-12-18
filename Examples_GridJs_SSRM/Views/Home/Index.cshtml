@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "SSRM examples";
+    var examples = new[]
+    {
+        new { Name = "Razor + CDN", Mark = "JS", Detail = "Server-rendered page loading gridjs-spreadsheet from the unpkg build, no build step.", Url = "/GridJs/Index" }
+    };
+}
+
+<section class="hero" aria-labelledby="page-title">
+    <div>
+        <p class="eyebrow">ASP.NET Core · GridJS · SSRM</p>
+        <h1 id="page-title">One backend.<br />Row blocks instead of one payload.</h1>
+        <p class="hero__copy">The demo opens the committed <code>ssrm-drawings-assets.xlsx</code> workbook through the server side row model: its 45 000 row <code>BigSSRM</code> sheet arrives in gzipped blocks of 200 rows, so the browser keeps only the rows around its viewport instead of the whole sheet.</p>
+    </div>
+    <aside class="run-note" aria-label="How to run">
+        <span class="run-note__label">Start</span>
+        <strong>dotnet run</strong>
+        <p>No frontend toolchain: the browser build comes from unpkg.</p>
+        <code>dotnet run --launch-profile http</code>
+    </aside>
+</section>
+
+<section class="examples-section" aria-labelledby="examples-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Open the demo</p>
+            <h2 id="examples-title">SSRM example</h2>
+        </div>
+        <span class="environment-chip">RAZOR</span>
+    </div>
+
+    <div class="demo-grid">
+        @foreach (var example in examples)
+        {
+            <a class="demo-card" href="@example.Url">
+                <span class="demo-card__mark" aria-hidden="true">@example.Mark</span>
+                <span class="demo-card__content">
+                    <strong>@example.Name</strong>
+                    <span>@example.Detail</span>
+                </span>
+                <span class="demo-card__arrow" aria-hidden="true">↗</span>
+            </a>
+        }
+    </div>
+</section>
+
+<section class="legacy-demo" aria-labelledby="legacy-title">
+    <div>
+        <p class="eyebrow">Server side row model</p>
+        <h2 id="legacy-title">What the demo exercises</h2>
+        <p>SSRM turns on when <code>GridJsOptions.Ssrm.BlockRowSize</code> is at least 200 rows and a sheet has at least that many data rows. <code>BigSSRM</code>, <code>ChartOnly</code> and <code>RefImage</code> qualify, the five row <code>SmallNormal</code> sheet does not, so both paths stay visible in one workbook. Scrolling fetches gzipped row blocks, search runs on the server, and the pictures arrive as a drawing bundle that the client mounts when an anchor scrolls into view; the charts ride along inside the sheet metadata instead.</p>
+    </div>
+    <a class="secondary-link" asp-controller="GridJs" asp-action="Index">Open Razor demo <span aria-hidden="true">→</span></a>
+</section>

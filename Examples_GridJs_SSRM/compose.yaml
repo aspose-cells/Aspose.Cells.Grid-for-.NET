@@ -1,0 +1,19 @@
+services:
+  gridjs-net-ssrm:
+    image: aspose-cells-gridjs-net-ssrm:local
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:${GRIDJS_DOTNET_PORT:-8080}:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:8080
+      HttpsRedirection__Enabled: "false"
+      ASPOSE_LICENSE_PATH: ${ASPOSE_LICENSE_PATH:-/app/license}
+    volumes:
+      - gridjs-net-ssrm-cache:/app/App_Data/GridJsCache
+    restart: unless-stopped
+
+volumes:
+  gridjs-net-ssrm-cache:

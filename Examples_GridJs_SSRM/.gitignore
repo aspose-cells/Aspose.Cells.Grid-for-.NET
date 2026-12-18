@@ -1,0 +1,9 @@
+App_Data/
+.learnings/
+bin/
+obj/
+*.log
+
+# Local Aspose license files, any name, never commit.
+*.lic
+license

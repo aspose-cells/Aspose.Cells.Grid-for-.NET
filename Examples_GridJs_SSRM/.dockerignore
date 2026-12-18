@@ -1,0 +1,19 @@
+.git
+.gitignore
+.learnings
+.vscode
+.vs
+App_Data
+bin
+obj
+**/bin
+**/obj
+*.log
+*.user
+Dockerfile*
+compose*.yml
+compose*.yaml
+
+# Local Aspose license files, any name, never enter the image.
+*.lic
+license

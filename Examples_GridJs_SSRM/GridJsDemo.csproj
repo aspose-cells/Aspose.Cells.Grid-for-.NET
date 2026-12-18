@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Aspose.Cells" Version="26.12.0" />
+    <PackageReference Include="Aspose.Cells.GridJs" Version="26.12.0" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.154.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <!-- GridJs 26.12.0 needs a newer Microsoft.Extensions.Options than the net6.0
+         shared framework provides; without this the restore fails with NU1605. -->
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+  </ItemGroup>
+
+</Project>
